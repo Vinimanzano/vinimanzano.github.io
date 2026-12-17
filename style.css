@@ -940,3 +940,9 @@ header li.refresh{
     color:#8fe0ad;
     margin-right:4px;
 }
+
+/* Seletor de idioma: opaco e, no telemóvel, fica só no topo (não sobrepõe texto ao rolar) */
+.lang-switch{ background:#141414; }
+@media (max-width: 768px){
+  .lang-switch{ position:absolute; }
+}
